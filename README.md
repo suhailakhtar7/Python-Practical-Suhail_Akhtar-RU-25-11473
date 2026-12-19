@@ -1,10 +1,10 @@
 # Python Programming Practical
 
 ## Student Details
-- **Student Name:** Zahid Raja
-- **ERP Number:** RU-25-11656
+- **Student Name:** Suhail Akhtar
+- **ERP Number:** RU-25-11473
 - **Subject:** Python Programming Practical
-- **Repository:** `Python-Practical-Zahid-Raja-RU-25-11656`
+- **Repository:** `Python-Practical-Suhail-Akhtar-RU-25-11473`
 
 ## Project Description
 This repository contains complete, tested, and well-documented Python programs for the **Python Programming Practical** coursework. Two practical questions have been implemented from each of the five units (10 programs in total), along with supporting modules, sample datasets, generated output files (TXT, CSV, JSON, XML), and data visualization charts (PNG).
